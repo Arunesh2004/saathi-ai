@@ -1,26 +1,210 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
-}
+  --font-heading: var(--font-sans);
+  
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* Custom AI Theme Colors */
+  --color-brand-cyan: #06b6d4;
+  --color-brand-indigo: #4f46e5;
+  --color-brand-violet: #7c3aed;
+  --color-brand-saffron: #f97316;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  
+  /* Custom Animations */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-delayed: float 6s ease-in-out 3s infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-shimmer: shimmer 2.5s linear infinite;
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Base Light Theme - Slightly tinted to deep blue */
+:root {
+  --background: oklch(0.98 0.01 260);
+  --foreground: oklch(0.15 0.05 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.05 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.05 260);
+  --primary: oklch(0.45 0.2 260); /* Deep Indigo */
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.95 0.02 260);
+  --secondary-foreground: oklch(0.25 0.1 260);
+  --muted: oklch(0.95 0.02 260);
+  --muted-foreground: oklch(0.55 0.05 260);
+  --accent: oklch(0.95 0.02 260);
+  --accent-foreground: oklch(0.25 0.1 260);
+  --destructive: oklch(0.6 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.9 0.02 260);
+  --input: oklch(0.9 0.02 260);
+  --ring: oklch(0.45 0.2 260);
+  --radius: 0.75rem;
+
+  /* Sidebar */
+  --sidebar: oklch(0.98 0.01 260);
+  --sidebar-foreground: oklch(0.15 0.05 260);
+  --sidebar-primary: oklch(0.45 0.2 260);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.95 0.02 260);
+  --sidebar-accent-foreground: oklch(0.25 0.1 260);
+  --sidebar-border: oklch(0.9 0.02 260);
+  --sidebar-ring: oklch(0.45 0.2 260);
+}
+
+/* Premium Dark Theme */
+.dark {
+  --background: oklch(0.08 0.02 260); /* Very Deep Blue Background - almost black but rich */
+  --foreground: oklch(0.98 0.01 260); /* Off-white with a hint of blue */
+  --card: oklch(0.12 0.02 260); /* Slightly lighter card */
+  --card-foreground: oklch(0.98 0.01 260);
+  --popover: oklch(0.12 0.02 260);
+  --popover-foreground: oklch(0.98 0.01 260);
+  --primary: oklch(0.65 0.2 260); /* Bright Indigo/Violet */
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.15 0.03 260);
+  --secondary-foreground: oklch(0.98 0.01 260);
+  --muted: oklch(0.15 0.03 260);
+  --muted-foreground: oklch(0.65 0.05 260);
+  --accent: oklch(0.18 0.04 260);
+  --accent-foreground: oklch(0.98 0.01 260);
+  --destructive: oklch(0.6 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.18 0.04 260);
+  --input: oklch(0.18 0.04 260);
+  --ring: oklch(0.65 0.2 260);
+
+  /* Sidebar */
+  --sidebar: oklch(0.10 0.02 260);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.65 0.2 260);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.18 0.04 260);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.18 0.04 260);
+  --sidebar-ring: oklch(0.65 0.2 260);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-brand-indigo/30 selection:text-white overflow-x-hidden;
+  }
+  
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    @apply outline-none ring-2 ring-brand-cyan/60 ring-offset-2 ring-offset-background transition-shadow rounded-sm;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-full hover:bg-muted-foreground/50 transition-colors;
+  }
+}
+
+/* --- Reusable Premium Design Utilities --- */
+@layer utilities {
+  .glass-card {
+    @apply bg-background/50 backdrop-blur-xl border border-white/10 shadow-2xl;
+  }
+  
+  .glass-card-hover {
+    @apply bg-background/50 backdrop-blur-xl border border-white/10 shadow-2xl hover:bg-background/70 hover:border-white/20 hover:shadow-brand-indigo/20 transition-all duration-300;
+  }
+  
+  .glass-nav {
+    @apply bg-background/40 backdrop-blur-xl border-b border-white/5 shadow-sm supports-[backdrop-filter]:bg-background/40;
+  }
+  
+  .glass-panel {
+    @apply bg-gradient-to-b from-white/5 to-transparent backdrop-blur-lg border border-white/10 rounded-2xl;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-cyan via-brand-indigo to-brand-violet;
+  }
+  
+  .text-gradient-saffron {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-indigo via-brand-violet to-brand-saffron;
+  }
+
+  .bg-glow {
+    @apply absolute -z-10 rounded-full blur-[120px] opacity-20 pointer-events-none mix-blend-screen;
+  }
+  
+  .bg-glow-primary {
+    @apply absolute -z-10 rounded-full blur-[100px] opacity-40 pointer-events-none bg-brand-indigo/30;
+  }
+  
+  .bg-glow-secondary {
+    @apply absolute -z-10 rounded-full blur-[100px] opacity-30 pointer-events-none bg-brand-cyan/20;
+  }
+
+  /* Shimmer effect for premium loading or borders */
+  .animate-shimmer-border {
+    background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%);
+    background-size: 200% auto;
+    animation: shimmer 3s linear infinite;
+  }
 }

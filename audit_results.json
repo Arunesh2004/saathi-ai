@@ -1,0 +1,426 @@
+[
+  {
+    "test": "Greeting",
+    "res": {
+      "content": "Hello! I’m Saathi AI. I can help you discover government schemes, scholarships, pensions, and accessibility support. How can I help you today?",
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {}
+          },
+          "queryType": "Greeting",
+          "activeGoal": "general",
+          "inferredCategories": [],
+          "knownFields": [],
+          "missingFields": [
+            "age",
+            "income",
+            "state",
+            "occupation",
+            "gender",
+            "category"
+          ],
+          "uncertainFields": []
+        },
+        "retrievedCount": 0
+      }
+    }
+  },
+  {
+    "test": "Context",
+    "res": {
+      "content": "I found some programs that you may qualify for:\n\n**Indira Gandhi National Disability Pension Scheme (IGNDPS)** (Needs Verification)\nThis might be a good fit, but I would need more information to be certain.\n\n**Stand-Up India Scheme** (Needs Verification)\nThis might be a good fit, but I would need more information to be certain.\n\nTo better verify your eligibility for these, could you please tell me your age and income?",
+      "schemes": [
+        {
+          "id": "scheme_004",
+          "title": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+          "description": "Financial assistance to individuals with severe and multiple disabilities.",
+          "matchPercentage": 0,
+          "category": "disability",
+          "requiredDocuments": [
+            "Disability Certificate",
+            "Age Proof",
+            "Aadhaar Card",
+            "BPL Ration Card"
+          ],
+          "url": "https://nsap.nic.in/"
+        },
+        {
+          "id": "scheme_007",
+          "title": "Stand-Up India Scheme",
+          "description": "Facilitates bank loans between ₹10 lakh and ₹1 Crore to at least one SC or ST borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise.",
+          "matchPercentage": 33,
+          "category": "women_entrepreneurship",
+          "requiredDocuments": [
+            "Identity Proof",
+            "Caste Certificate",
+            "Business Project Report"
+          ],
+          "url": "https://www.standupmitra.in/"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {
+              "disability_status": "inferred",
+              "state": "inferred",
+              "category": "inferred"
+            },
+            "disability_status": true,
+            "state": "bihar",
+            "category": "SC"
+          },
+          "queryType": "Discovery",
+          "activeGoal": "disability_assistance",
+          "inferredCategories": [
+            "disability"
+          ],
+          "knownFields": [
+            "disability_status",
+            "state",
+            "category"
+          ],
+          "missingFields": [
+            "age",
+            "income",
+            "occupation",
+            "gender"
+          ],
+          "uncertainFields": [
+            "disability_status",
+            "state",
+            "category"
+          ]
+        },
+        "retrievedCount": 2
+      }
+    }
+  },
+  {
+    "test": "Correction",
+    "res": {
+      "content": "I found some programs that you may qualify for:\n\n**Indira Gandhi National Disability Pension Scheme (IGNDPS)** (Needs Verification)\nThis might be a good fit, but I would need more information to be certain.\n\n**National Scholarship Portal - Pre Matric** (Moderate Match)\nThis might be a good fit, but I would need more information to be certain.\n\nTo better verify your eligibility for these, could you please tell me your age and income?",
+      "schemes": [
+        {
+          "id": "scheme_004",
+          "title": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+          "description": "Financial assistance to individuals with severe and multiple disabilities.",
+          "matchPercentage": 0,
+          "category": "disability",
+          "requiredDocuments": [
+            "Disability Certificate",
+            "Age Proof",
+            "Aadhaar Card",
+            "BPL Ration Card"
+          ],
+          "url": "https://nsap.nic.in/"
+        },
+        {
+          "id": "scheme_002",
+          "title": "National Scholarship Portal - Pre Matric",
+          "description": "Scholarship for students from minority communities to encourage them to continue their education.",
+          "matchPercentage": 0,
+          "category": "scholarship",
+          "requiredDocuments": [
+            "Previous Year Marksheet",
+            "Income Certificate",
+            "Aadhaar Card",
+            "Bank Account"
+          ],
+          "url": "https://scholarships.gov.in/"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {
+              "disability_status": "inferred",
+              "state": "inferred",
+              "category": "inferred"
+            },
+            "disability_status": true,
+            "state": "uttar pradesh",
+            "category": "SC"
+          },
+          "queryType": "Discovery",
+          "activeGoal": "disability_assistance",
+          "inferredCategories": [
+            "disability"
+          ],
+          "knownFields": [
+            "disability_status",
+            "state",
+            "category"
+          ],
+          "missingFields": [
+            "age",
+            "income",
+            "occupation",
+            "gender"
+          ],
+          "uncertainFields": [
+            "disability_status",
+            "state",
+            "category"
+          ]
+        },
+        "retrievedCount": 2
+      }
+    }
+  },
+  {
+    "test": "Grounding",
+    "res": {
+      "content": "I found some programs that you may qualify for:\n\n**Indira Gandhi National Disability Pension Scheme (IGNDPS)** (Needs Verification)\nThis might be a good fit, but I would need more information to be certain.\n\n**National Scholarship Portal - Pre Matric** (Moderate Match)\nThis might be a good fit, but I would need more information to be certain.\n\nTo better verify your eligibility for these, could you please tell me your age and income?",
+      "schemes": [
+        {
+          "id": "scheme_004",
+          "title": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+          "description": "Financial assistance to individuals with severe and multiple disabilities.",
+          "matchPercentage": 0,
+          "category": "disability",
+          "requiredDocuments": [
+            "Disability Certificate",
+            "Age Proof",
+            "Aadhaar Card",
+            "BPL Ration Card"
+          ],
+          "url": "https://nsap.nic.in/"
+        },
+        {
+          "id": "scheme_002",
+          "title": "National Scholarship Portal - Pre Matric",
+          "description": "Scholarship for students from minority communities to encourage them to continue their education.",
+          "matchPercentage": 0,
+          "category": "scholarship",
+          "requiredDocuments": [
+            "Previous Year Marksheet",
+            "Income Certificate",
+            "Aadhaar Card",
+            "Bank Account"
+          ],
+          "url": "https://scholarships.gov.in/"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {
+              "disability_status": "inferred",
+              "state": "inferred",
+              "category": "inferred"
+            },
+            "disability_status": true,
+            "state": "uttar pradesh",
+            "category": "SC"
+          },
+          "queryType": "Discovery",
+          "activeGoal": "disability_assistance",
+          "inferredCategories": [
+            "disability"
+          ],
+          "knownFields": [
+            "disability_status",
+            "state",
+            "category"
+          ],
+          "missingFields": [
+            "age",
+            "income",
+            "occupation",
+            "gender"
+          ],
+          "uncertainFields": [
+            "disability_status",
+            "state",
+            "category"
+          ]
+        },
+        "retrievedCount": 2
+      }
+    }
+  },
+  {
+    "test": "OCR",
+    "res": {
+      "content": "I have successfully analyzed your document. Based on your newly verified details, here are some programs you may qualify for:\n\n**Indira Gandhi National Disability Pension Scheme (IGNDPS)** (Moderate Match)\nThis might be a good fit, but I would need more information to be certain.\n\n**Maharashtra Mahatma Jyotirao Phule Shetkari Karjmukti Yojana** (Moderate Match)\nThis might be a good fit, but I would need more information to be certain.\n\nTo better verify your eligibility for these, could you please tell me your age and income?",
+      "schemes": [
+        {
+          "id": "scheme_004",
+          "title": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+          "description": "Financial assistance to individuals with severe and multiple disabilities.",
+          "matchPercentage": 0,
+          "category": "disability",
+          "requiredDocuments": [
+            "Disability Certificate",
+            "Age Proof",
+            "Aadhaar Card",
+            "BPL Ration Card"
+          ],
+          "url": "https://nsap.nic.in/"
+        },
+        {
+          "id": "scheme_006",
+          "title": "Maharashtra Mahatma Jyotirao Phule Shetkari Karjmukti Yojana",
+          "description": "Crop loan waiver scheme for farmers in Maharashtra.",
+          "matchPercentage": 50,
+          "category": "agriculture",
+          "requiredDocuments": [
+            "Aadhaar Card",
+            "Bank Account Linked to Aadhaar",
+            "Crop Loan details"
+          ],
+          "url": "https://mjpsky.maharashtra.gov.in/"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {
+              "disability_status": "ocr",
+              "disability_percentage": "ocr",
+              "state": "ocr"
+            },
+            "disability_status": true,
+            "disability_percentage": 40,
+            "state": "maharashtra"
+          },
+          "queryType": "Verification",
+          "activeGoal": "disability_assistance",
+          "inferredCategories": [
+            "disability"
+          ],
+          "knownFields": [
+            "disability_status",
+            "disability_percentage",
+            "state"
+          ],
+          "missingFields": [
+            "age",
+            "income",
+            "occupation",
+            "category",
+            "gender"
+          ],
+          "uncertainFields": []
+        },
+        "retrievedCount": 2
+      }
+    }
+  },
+  {
+    "test": "Multilingual",
+    "res": {
+      "content": "मुझे कुछ योजनाएं मिली हैं जिनके लिए आप पात्र हो सकते हैं:\n\n**Indira Gandhi National Disability Pension Scheme (IGNDPS)** (Needs Verification)\nयह आपके लिए उपयुक्त हो सकता है, लेकिन मुझे पूरी तरह सुनिश्चित होने के लिए कुछ और जानकारी की आवश्यकता है।\n\nइन योजनाओं के लिए आपकी पात्रता को बेहतर ढंग से जांचने के लिए, क्या आप कृपया मुझे अपना राज्य and आयु बता सकते हैं?",
+      "schemes": [
+        {
+          "id": "scheme_004",
+          "title": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+          "description": "Financial assistance to individuals with severe and multiple disabilities.",
+          "matchPercentage": 0,
+          "category": "disability",
+          "requiredDocuments": [
+            "Disability Certificate",
+            "Age Proof",
+            "Aadhaar Card",
+            "BPL Ration Card"
+          ],
+          "url": "https://nsap.nic.in/"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {
+              "disability_status": "inferred"
+            },
+            "disability_status": true
+          },
+          "queryType": "Discovery",
+          "activeGoal": "disability_assistance",
+          "inferredCategories": [
+            "disability"
+          ],
+          "knownFields": [
+            "disability_status"
+          ],
+          "missingFields": [
+            "state",
+            "age",
+            "income",
+            "occupation",
+            "category",
+            "gender"
+          ],
+          "uncertainFields": [
+            "disability_status"
+          ]
+        },
+        "retrievedCount": 1
+      }
+    }
+  },
+  {
+    "test": "Out of Domain",
+    "res": {
+      "content": "I am primarily here to help you discover government schemes, scholarships, and assistance programs. Is there a specific type of support I can help you find for you or your family?",
+      "usage": {
+        "prompt_tokens": 150,
+        "completion_tokens": 200,
+        "total_tokens": 350
+      },
+      "metadata": {
+        "intent": {
+          "profile": {
+            "fieldSources": {}
+          },
+          "queryType": "Out of Domain",
+          "activeGoal": "general",
+          "inferredCategories": [],
+          "knownFields": [],
+          "missingFields": [
+            "age",
+            "income",
+            "state",
+            "occupation",
+            "gender",
+            "category"
+          ],
+          "uncertainFields": []
+        },
+        "retrievedCount": 0
+      }
+    }
+  }
+]

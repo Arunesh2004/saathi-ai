@@ -1,0 +1,37 @@
+{
+  "id": "journey-3-1779955031202",
+  "activeGoals": [
+    "explore alternative career paths",
+    "regain motivation for career planning"
+  ],
+  "abandonedGoals": [],
+  "deferredGoals": [],
+  "completedGoals": [],
+  "unresolvedBlockers": [
+    "lack of clarity on career path",
+    "demotivation regarding government exams"
+  ],
+  "preferences": {},
+  "educationalJourney": {},
+  "strategicNotes": [
+    "User needs empathetic support and guidance on career exploration.",
+    "Avoid pushing specific pathways; focus on understanding user's interests and strengths."
+  ],
+  "completedMilestones": [],
+  "actionHistory": [],
+  "activeConflicts": [],
+  "consistencySignals": [],
+  "hesitationPatterns": [],
+  "burnoutIndicators": [
+    "expressed_fatigue"
+  ],
+  "motivationConfidence": {},
+  "decisionLoops": [],
+  "abandonedActionChains": [],
+  "lastUpdated": 1779955069320,
+  "journeyStage": "exploration",
+  "guidanceAdaptationMode": "OVERWHELM",
+  "trajectoryPatterns": [],
+  "relationshipMode": "EXPLORATION",
+  "guidanceSaturationLevel": "NORMAL"
+}

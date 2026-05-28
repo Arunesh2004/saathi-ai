@@ -1,0 +1,42 @@
+{
+  "id": "journey-5-1779955031202",
+  "activeGoals": [
+    "career path clarification",
+    "understanding value of CUET"
+  ],
+  "abandonedGoals": [],
+  "deferredGoals": [],
+  "completedGoals": [],
+  "unresolvedBlockers": [
+    "uncertainty about CUET's worth",
+    "considering immediate employment over education",
+    "fear of failure",
+    "indecision"
+  ],
+  "preferences": {},
+  "educationalJourney": {},
+  "strategicNotes": [
+    "User is weighing higher education via CUET against immediate entry into the job market. Needs comparative guidance.",
+    "User is expressing self-doubt and fear of failure regarding a decision."
+  ],
+  "completedMilestones": [],
+  "actionHistory": [],
+  "activeConflicts": [],
+  "consistencySignals": [],
+  "hesitationPatterns": [
+    "decision_loop"
+  ],
+  "burnoutIndicators": [],
+  "motivationConfidence": {
+    "career path clarification": 0,
+    "understanding value of CUET": 0
+  },
+  "decisionLoops": [],
+  "abandonedActionChains": [],
+  "lastUpdated": 1779955135963,
+  "journeyStage": "planning",
+  "guidanceAdaptationMode": "EXPLORATION",
+  "trajectoryPatterns": [],
+  "relationshipMode": "REFOCUS",
+  "guidanceSaturationLevel": "NORMAL"
+}
